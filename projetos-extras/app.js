@@ -23,7 +23,7 @@ console.log(validadorIdade(19));
 //Desenvolva uma função que valide se uma string é vazia ou não.
 
 function validadorString (string) {
-    return string === "" ? "Srting vazia" : "String não vazia";
+    return string === "" ? "String vazia" : "String não vazia";
 }
 
 console.log(validadorString("Com texto."));
@@ -54,8 +54,8 @@ function caculadorMedia (num1, num2) {
 console.log(caculadorMedia(8,5));
 //Desenvolva uma função que receba um array como parâmetro e retorne o seu tamanho.
 
-function tamanhoLista() {
-    return tamanhoLista.length;
+function tamanhoLista(lista) {
+    return lista.length;
 }
 
 const listaEx = [1,2,3,4,5,6,7,8,9,10];
